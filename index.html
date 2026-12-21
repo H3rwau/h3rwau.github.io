@@ -4,11 +4,11 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>H3rwau · 后端开发工程师</title>
-  <meta name="description" content="H3rwau（Hers），后端开发工程师。关注 Java 后端、分布式与中间件、可观测性与 AI Agent 开发。个人技术博客：https://www.h3rwau.com/">
+  <meta name="description" content="H3rwau（Hers），后端开发工程师。记录后端开发、中间件、可观测性与 AI 开发的原理复盘与实战踩坑。个人技术博客：https://www.h3rwau.com/">
   <meta name="author" content="H3rwau">
   <meta name="keywords" content="H3rwau, Hers, 后端开发, Java, 分布式, 中间件, 可观测性, AI Agent">
-  <meta name="theme-color" content="#f4f0e8" media="(prefers-color-scheme: light)">
-  <meta name="theme-color" content="#161411" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#fbfaf7" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#1b1d1b" media="(prefers-color-scheme: dark)">
   <link rel="canonical" href="https://h3rwau.github.io/">
   <link rel="icon" href="/assets/obito.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="/assets/obito.jpg">
@@ -17,12 +17,12 @@
   <meta property="og:locale" content="zh_CN">
   <meta property="og:site_name" content="H3rwau">
   <meta property="og:title" content="H3rwau · 后端开发工程师">
-  <meta property="og:description" content="seeking realistic romanticism in the ridiculous world. 个人技术博客：www.h3rwau.com">
+  <meta property="og:description" content="分享 · 思考 · 生活。个人技术博客：www.h3rwau.com">
   <meta property="og:url" content="https://h3rwau.github.io/">
   <meta property="og:image" content="https://h3rwau.github.io/assets/obito.jpg">
   <meta name="twitter:card" content="summary">
   <meta name="twitter:title" content="H3rwau · 后端开发工程师">
-  <meta name="twitter:description" content="seeking realistic romanticism in the ridiculous world. 个人技术博客：www.h3rwau.com">
+  <meta name="twitter:description" content="分享 · 思考 · 生活。个人技术博客：www.h3rwau.com">
   <meta name="twitter:image" content="https://h3rwau.github.io/assets/obito.jpg">
 
   <script>
@@ -39,62 +39,58 @@
   <style>
     :root {
       color-scheme: light;
-      --bg: #f4f0e8;
-      --bg-elev: #fbf8f2;
-      --ink: #1c1915;
-      --ink-soft: #5c564c;
-      --line: #ddd4c6;
-      --accent: #2f4a3c;
-      --accent-ink: #f7f3eb;
-      --focus: #2f4a3c;
-      --shadow: 0 18px 40px rgba(48, 38, 24, 0.08);
-      --glow: rgba(47, 74, 60, 0.08);
-      --serif: "Iowan Old Style", "Palatino Linotype", Palatino, "Songti SC", "Noto Serif SC", "Source Han Serif SC", "STSong", Georgia, serif;
-      --sans: "Avenir Next", "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Microsoft YaHei", sans-serif;
+      --ui-bg: #fbfaf7;
+      --ui-surface: #ffffff;
+      --ui-text: #272925;
+      --ui-muted: #70716a;
+      --ui-border: #deded5;
+      --ui-accent: #aa4339;
+      --ui-accent-hover: #87332b;
+      --ui-soft: #f0eee7;
+      --ui-on-accent: #ffffff;
+      --ui-serif: "Iowan Old Style", "Songti SC", STSong, SimSun, Georgia, serif;
+      --ui-sans: "Helvetica Neue", Helvetica, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Arial, sans-serif;
     }
 
     @media (prefers-color-scheme: dark) {
       :root:not([data-theme="light"]) {
         color-scheme: dark;
-        --bg: #161411;
-        --bg-elev: #1e1b17;
-        --ink: #f3eee4;
-        --ink-soft: #b3aa9c;
-        --line: #353028;
-        --accent: #c9d7c4;
-        --accent-ink: #161411;
-        --focus: #c9d7c4;
-        --shadow: 0 18px 40px rgba(0, 0, 0, 0.28);
-        --glow: rgba(201, 215, 196, 0.06);
+        --ui-bg: #1b1d1b;
+        --ui-surface: #222522;
+        --ui-text: #e6e6dc;
+        --ui-muted: #b0b1a6;
+        --ui-border: #41443d;
+        --ui-accent: #ea9987;
+        --ui-accent-hover: #f2b6a8;
+        --ui-soft: #292d27;
+        --ui-on-accent: #211b18;
       }
     }
 
     :root[data-theme="dark"] {
       color-scheme: dark;
-      --bg: #161411;
-      --bg-elev: #1e1b17;
-      --ink: #f3eee4;
-      --ink-soft: #b3aa9c;
-      --line: #353028;
-      --accent: #c9d7c4;
-      --accent-ink: #161411;
-      --focus: #c9d7c4;
-      --shadow: 0 18px 40px rgba(0, 0, 0, 0.28);
-      --glow: rgba(201, 215, 196, 0.06);
+      --ui-bg: #1b1d1b;
+      --ui-surface: #222522;
+      --ui-text: #e6e6dc;
+      --ui-muted: #b0b1a6;
+      --ui-border: #41443d;
+      --ui-accent: #ea9987;
+      --ui-accent-hover: #f2b6a8;
+      --ui-soft: #292d27;
+      --ui-on-accent: #211b18;
     }
 
     :root[data-theme="light"] {
       color-scheme: light;
-      --bg: #f4f0e8;
-      --bg-elev: #fbf8f2;
-      --ink: #1c1915;
-      --ink-soft: #5c564c;
-      --line: #ddd4c6;
-      --accent: #2f4a3c;
-      --accent-ink: #f7f3eb;
-      --focus: #2f4a3c;
-      --shadow: 0 18px 40px rgba(48, 38, 24, 0.08);
-      --glow: rgba(47, 74, 60, 0.08);
+      --ui-bg: #fbfaf7;
+      --ui-surface: #ffffff;
+      --ui-text: #272925;
+      --ui-muted: #70716a;
+      --ui-border: #deded5;
+      --ui-accent: #aa4339;
+      --ui-accent-hover: #87332b;
+      --ui-soft: #f0eee7;
+      --ui-on-accent: #ffffff;
     }
 
     *,
@@ -110,17 +106,16 @@
     body {
       margin: 0;
       min-height: 100vh;
-      background:
-        radial-gradient(1200px 500px at 10% -10%, var(--glow), transparent 55%),
-        var(--bg);
-      color: var(--ink);
-      font-family: var(--sans);
+      background: var(--ui-bg);
+      color: var(--ui-text);
+      font-family: var(--ui-sans);
+      font-size: 16px;
       line-height: 1.6;
-      letter-spacing: 0.01em;
     }
 
     a {
       color: inherit;
+      text-decoration: none;
     }
 
     img {
@@ -129,74 +124,108 @@
     }
 
     .skip {
-      position: absolute;
-      left: 1rem;
-      top: -3rem;
-      background: var(--ink);
-      color: var(--bg);
-      padding: 0.5rem 0.8rem;
-      z-index: 10;
+      position: fixed;
+      left: 12px;
+      top: -100px;
+      padding: 12px;
+      background: var(--ui-surface);
+      z-index: 100;
     }
 
     .skip:focus {
-      top: 1rem;
+      top: 10px;
     }
 
-    .wrap {
-      width: min(1080px, calc(100% - 2.5rem));
-      margin: 0 auto;
+    .page {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
     }
 
-    header.site {
+    .header {
+      position: sticky;
+      top: 0;
+      z-index: 30;
+      border-bottom: 1px solid var(--ui-border);
+      background: var(--ui-bg);
+    }
+
+    .nav {
+      max-width: 1160px;
+      margin: auto;
       display: flex;
       align-items: center;
-      justify-content: space-between;
-      padding: 1.4rem 0 0.4rem;
+      gap: 24px;
+      padding: 20px 32px;
+      min-height: 88px;
     }
 
     .brand {
       display: flex;
-      align-items: baseline;
-      gap: 0.7rem;
-      text-decoration: none;
+      align-items: center;
+      gap: 10px;
+      font-size: 23px;
+      font-weight: 650;
+      color: var(--ui-accent);
+      min-width: 0;
     }
 
-    .brand strong {
-      font-family: var(--serif);
-      font-size: 1.15rem;
-      font-weight: 600;
-      letter-spacing: 0.04em;
+    .brand svg {
+      width: 30px;
+      height: 30px;
+      flex-shrink: 0;
     }
 
-    .brand span {
-      color: var(--ink-soft);
-      font-size: 0.82rem;
+    .links {
+      display: flex;
+      align-items: center;
+      gap: 24px;
+      margin-left: auto;
+      font-size: 14px;
     }
 
-    .theme-toggle {
-      appearance: none;
-      border: 1px solid var(--line);
-      background: var(--bg-elev);
-      color: var(--ink);
-      width: 2.5rem;
-      height: 2.5rem;
-      border-radius: 999px;
-      display: grid;
-      place-items: center;
+    .links a {
+      padding: 8px 0;
+      white-space: nowrap;
+    }
+
+    .links a:hover,
+    .page a:hover:not(.cta):not(.brand) {
+      color: var(--ui-accent);
+    }
+
+    .tools {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-shrink: 0;
+    }
+
+    .icon-button,
+    .menu-toggle {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-width: 36px;
+      min-height: 36px;
+      padding: 0;
+      border: 0;
+      background: transparent;
+      color: var(--ui-text);
+      border-radius: 4px;
       cursor: pointer;
     }
 
-    .theme-toggle:focus-visible,
-    .cta:focus-visible,
-    .text-link:focus-visible,
-    .brand:focus-visible {
-      outline: 2px solid var(--focus);
-      outline-offset: 3px;
+    .icon-button:hover,
+    .menu-toggle:hover {
+      background: var(--ui-soft);
+      color: var(--ui-accent);
     }
 
-    .theme-toggle svg {
-      width: 1.1rem;
-      height: 1.1rem;
+    .icon-button svg,
+    .menu-toggle svg {
+      width: 19px;
+      height: 19px;
     }
 
     .icon-sun { display: none; }
@@ -210,207 +239,301 @@
       :root:not([data-theme="light"]) .icon-moon { display: none; }
     }
 
-    main {
-      padding: 3.2rem 0 4.5rem;
+    .menu-toggle {
+      display: none;
     }
 
-    .hero {
+    .main {
+      width: 100%;
+      max-width: 1160px;
+      margin: auto;
+      padding: 0 32px 48px;
+      flex: 1;
+      min-width: 0;
+    }
+
+    .intro {
       display: grid;
-      grid-template-columns: 1.15fr 0.85fr;
-      gap: 3.5rem;
-      align-items: start;
+      grid-template-columns: minmax(0, 1fr) 310px;
+      align-items: center;
+      gap: 70px;
+      padding: 66px 0 52px;
     }
 
-    .kicker {
-      margin: 0 0 1rem;
-      color: var(--ink-soft);
-      font-size: 0.82rem;
-      letter-spacing: 0.18em;
-      text-transform: uppercase;
+    .eyebrow {
+      margin: 0;
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 0.14em;
+      color: var(--ui-accent);
     }
 
     h1 {
+      margin: 12px 0 18px;
+      font: 500 42px/1.5 var(--ui-serif);
+      overflow-wrap: anywhere;
+    }
+
+    .lead {
       margin: 0;
-      font-family: var(--serif);
-      font-weight: 600;
-      font-size: clamp(3rem, 7vw, 5.4rem);
-      line-height: 0.95;
-      letter-spacing: -0.03em;
+      max-width: 38rem;
+      color: var(--ui-muted);
+      font-size: 15px;
+      line-height: 1.85;
     }
 
-    .alias {
-      margin: 0.85rem 0 0;
-      color: var(--ink-soft);
-      font-size: 1.05rem;
-    }
-
-    .tagline {
-      margin: 1.8rem 0 0;
-      max-width: 28rem;
-      font-family: var(--serif);
-      font-size: clamp(1.25rem, 2.4vw, 1.6rem);
-      line-height: 1.45;
-      font-style: italic;
-    }
-
-    .slogan {
-      margin: 1.1rem 0 0;
-      color: var(--ink-soft);
-      letter-spacing: 0.22em;
-      font-size: 0.92rem;
-    }
-
-    .panel {
-      background: var(--bg-elev);
-      border: 1px solid var(--line);
-      box-shadow: var(--shadow);
-      padding: 1.6rem 1.5rem 1.45rem;
-    }
-
-    .panel h2 {
-      margin: 0;
-      font-family: var(--serif);
-      font-size: 1.35rem;
+    .lead strong {
+      color: var(--ui-text);
       font-weight: 600;
     }
 
-    .panel p {
-      margin: 0.7rem 0 1.3rem;
-      color: var(--ink-soft);
-      font-size: 0.95rem;
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 16px 22px;
+      margin-top: 28px;
     }
 
     .cta {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 1rem;
-      width: 100%;
-      text-decoration: none;
-      background: var(--accent);
-      color: var(--accent-ink);
-      padding: 1rem 1.1rem;
+      display: inline-flex;
+      flex-direction: column;
+      justify-content: center;
+      min-height: 48px;
+      padding: 10px 18px;
+      background: var(--ui-accent);
+      color: var(--ui-on-accent);
+      border-radius: 4px;
       font-weight: 600;
+      line-height: 1.3;
+    }
+
+    .cta:hover {
+      background: var(--ui-accent-hover);
+      color: var(--ui-on-accent);
     }
 
     .cta small {
-      display: block;
       font-weight: 500;
-      opacity: 0.82;
-      letter-spacing: 0.02em;
-    }
-
-    .cta .arrow {
-      font-size: 1.3rem;
-      line-height: 1;
-    }
-
-    .secondary {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 0.9rem 1.3rem;
-      margin-top: 1.15rem;
+      opacity: 0.88;
+      font-size: 12px;
     }
 
     .text-link {
-      color: var(--ink);
-      text-decoration: none;
-      border-bottom: 1px solid var(--line);
-      padding-bottom: 0.1rem;
-      font-size: 0.95rem;
+      color: var(--ui-muted);
+      font-size: 14px;
     }
 
-    .text-link:hover {
-      border-bottom-color: var(--ink);
+    .profile {
+      border-left: 1px solid var(--ui-border);
+      padding-left: 26px;
+      font-size: 13px;
     }
 
-    .text-link.quiet {
-      color: var(--ink-soft);
+    .profile-head {
+      display: flex;
+      gap: 12px;
+      align-items: center;
+      margin-bottom: 14px;
+    }
+
+    .profile-head img {
+      width: 44px;
+      height: 44px;
+      object-fit: cover;
+      border-radius: 50%;
+      background: var(--ui-soft);
+    }
+
+    .profile-head strong {
+      display: block;
+      font-size: 15px;
+      font-weight: 650;
+    }
+
+    .profile-head span {
+      color: var(--ui-muted);
+      font-size: 12px;
+    }
+
+    .quote {
+      margin: 0;
+      color: var(--ui-muted);
+      font-family: var(--ui-serif);
+      font-style: italic;
+      line-height: 1.7;
+    }
+
+    .profile-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px 18px;
+      margin-top: 16px;
+      font-size: 12px;
+    }
+
+    .feed {
+      border-top: 1px solid var(--ui-accent);
+      padding-top: 30px;
+    }
+
+    .feed-head {
+      display: flex;
+      justify-content: space-between;
+      gap: 16px;
+      align-items: baseline;
+      margin-bottom: 8px;
+    }
+
+    .feed h2 {
+      margin: 8px 0 0;
+      font-family: var(--ui-serif);
+      font-size: 25px;
+      font-weight: 500;
     }
 
     .focus {
-      margin-top: 4.2rem;
-      padding-top: 1.6rem;
-      border-top: 1px solid var(--line);
-    }
-
-    .focus h2 {
-      margin: 0 0 1.2rem;
-      font-size: 0.82rem;
-      letter-spacing: 0.18em;
-      text-transform: uppercase;
-      color: var(--ink-soft);
-      font-weight: 600;
-    }
-
-    .focus ol {
-      list-style: none;
-      margin: 0;
-      padding: 0;
       display: grid;
-      grid-template-columns: repeat(4, 1fr);
-      gap: 1rem;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 18px 28px;
+      margin: 22px 0 8px;
     }
 
-    .focus li {
-      padding-top: 0.7rem;
-      border-top: 1px solid var(--line);
+    .focus p {
+      margin: 0;
+      padding-top: 14px;
+      border-top: 1px solid var(--ui-border);
+      font-family: var(--ui-serif);
+      font-size: 18px;
     }
 
-    .focus .num {
-      display: block;
-      color: var(--ink-soft);
-      font-size: 0.78rem;
-      letter-spacing: 0.12em;
-      margin-bottom: 0.35rem;
+    .index {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 0 40px;
+      margin-top: 28px;
     }
 
-    .focus .label {
-      font-family: var(--serif);
-      font-size: 1.15rem;
-    }
-
-    footer.site {
-      border-top: 1px solid var(--line);
-      padding: 1.3rem 0 2rem;
-      color: var(--ink-soft);
-      font-size: 0.88rem;
+    .index a {
       display: flex;
       justify-content: space-between;
-      gap: 1rem;
+      gap: 16px;
+      padding: 22px 0;
+      border-bottom: 1px solid var(--ui-border);
+      font-size: 22px;
+      font-family: var(--ui-serif);
+    }
+
+    .index small {
+      color: var(--ui-muted);
+      font-size: 13px;
+      font-family: var(--ui-sans);
+      align-self: center;
+    }
+
+    .footer {
+      margin-top: auto;
+      border-top: 1px solid var(--ui-border);
+      color: var(--ui-muted);
+    }
+
+    .footer-inner {
+      max-width: 1160px;
+      margin: auto;
+      padding: 28px 32px;
+      display: flex;
+      justify-content: space-between;
+      gap: 18px;
       flex-wrap: wrap;
+      font-size: 12px;
     }
 
-    @media (max-width: 860px) {
-      .hero {
-        grid-template-columns: 1fr;
-        gap: 2.2rem;
+    .icon-button:focus-visible,
+    .menu-toggle:focus-visible,
+    .cta:focus-visible,
+    .brand:focus-visible,
+    .links a:focus-visible,
+    .index a:focus-visible,
+    .text-link:focus-visible,
+    .profile-links a:focus-visible {
+      outline: 2px solid var(--ui-accent);
+      outline-offset: 3px;
+    }
+
+    @media (max-width: 1024px) {
+      .nav,
+      .links {
+        gap: 14px;
       }
 
-      main {
-        padding-top: 2.2rem;
-      }
-
-      .focus ol {
-        grid-template-columns: 1fr 1fr;
+      .intro {
+        gap: 32px;
       }
     }
 
-    @media (max-width: 520px) {
-      .wrap {
-        width: min(1080px, calc(100% - 1.6rem));
+    @media (max-width: 767px) {
+      .main {
+        padding: 0 20px 30px;
       }
 
-      .brand span {
+      .nav {
+        flex-wrap: wrap;
+        padding: 14px 20px;
+        min-height: 72px;
+      }
+
+      .brand {
+        font-size: 20px;
+        flex: 1;
+      }
+
+      .menu-toggle {
+        display: inline-flex;
+      }
+
+      .links {
         display: none;
+        order: 3;
+        width: 100%;
+        margin: 0;
+        flex-wrap: wrap;
       }
 
-      .focus ol {
+      .links.is-open {
+        display: flex;
+      }
+
+      .tools {
+        margin-left: auto;
+      }
+
+      .intro {
+        grid-template-columns: 1fr;
+        padding: 38px 0;
+        gap: 28px;
+      }
+
+      h1 {
+        font-size: 32px;
+      }
+
+      .profile {
+        border-left: 0;
+        border-top: 1px solid var(--ui-border);
+        padding: 20px 0 0;
+      }
+
+      .focus,
+      .index {
         grid-template-columns: 1fr;
       }
 
-      .cta {
-        align-items: flex-start;
+      .index a {
+        font-size: 20px;
+      }
+
+      .footer-inner {
+        padding: 24px 20px;
       }
     }
 
@@ -422,83 +545,129 @@
 <body>
   <a class="skip" href="#content">跳到主要内容</a>
 
-  <div class="wrap">
-    <header class="site">
-      <a class="brand" href="./">
-        <strong>H3rwau</strong>
-        <span>后端开发工程师</span>
-      </a>
-      <button class="theme-toggle" type="button" id="theme-toggle" aria-label="切换浅色或深色模式">
-        <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true">
-          <path d="M20.5 14.2A8.2 8.2 0 0 1 9.8 3.5 8.5 8.5 0 1 0 20.5 14.2z"></path>
-        </svg>
-        <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true">
-          <circle cx="12" cy="12" r="4"></circle>
-          <path d="M12 3v1.6M12 19.4V21M4.9 4.9l1.1 1.1M18 18l1.1 1.1M3 12h1.6M19.4 12H21M4.9 19.1 6 18M18 6l1.1-1.1"></path>
-        </svg>
-      </button>
+  <div class="page">
+    <header class="header">
+      <div class="nav">
+        <a class="brand" href="./" aria-label="H3rwau 首页">
+          <svg viewBox="0 0 64 64" aria-hidden="true">
+            <rect width="64" height="64" rx="12" fill="currentColor"></rect>
+            <path fill="var(--ui-bg)" d="M12 12h18v6h-5v11h14V18h-5v-6h18v6h-5v28h5v6H34v-6h5V35H25v11h5v6H12v-6h5V18h-5Z"></path>
+          </svg>
+          <span>H3rwau's blog</span>
+        </a>
+
+        <nav class="links" id="site-navigation" aria-label="主导航">
+          <a href="https://www.h3rwau.com/">博客</a>
+          <a href="https://github.com/H3rwau" rel="noopener noreferrer">GitHub</a>
+          <a href="./archive.html">旧版归档</a>
+        </nav>
+
+        <div class="tools">
+          <button class="icon-button" type="button" id="theme-toggle" aria-label="切换浅色或深色模式">
+            <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true">
+              <path d="M20.5 14.2A8.2 8.2 0 0 1 9.8 3.5 8.5 8.5 0 1 0 20.5 14.2z"></path>
+            </svg>
+            <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true">
+              <circle cx="12" cy="12" r="4"></circle>
+              <path d="M12 3v1.6M12 19.4V21M4.9 4.9l1.1 1.1M18 18l1.1 1.1M3 12h1.6M19.4 12H21M4.9 19.1 6 18M18 6l1.1-1.1"></path>
+            </svg>
+          </button>
+          <button class="menu-toggle" type="button" id="menu-toggle" aria-expanded="false" aria-controls="site-navigation" aria-label="打开导航菜单">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true">
+              <path d="M4 7h16M4 12h16M4 17h16"></path>
+            </svg>
+          </button>
+        </div>
+      </div>
     </header>
 
-    <main id="content">
-      <section class="hero" aria-labelledby="name">
+    <main class="main" id="content">
+      <section class="intro" aria-labelledby="hero-title">
         <div>
-          <p class="kicker">Personal site</p>
-          <h1 id="name">H3rwau</h1>
-          <p class="alias">Hers · 后端开发工程师</p>
-          <p class="tagline">seeking realistic romanticism in the ridiculous world.</p>
-          <p class="slogan">分享 · 思考 · 生活</p>
+          <p class="eyebrow">分享 · 思考 · 生活</p>
+          <h1 id="hero-title">H3rwau的后端学习实践记录</h1>
+          <p class="lead">记录 <strong>后端开发</strong>、<strong>中间件</strong>、<strong>可观测性</strong>与 <strong>AI 开发</strong>的原理复盘与实战踩坑，偶尔也写写日常思考与生活碎片。</p>
+          <div class="actions">
+            <a class="cta" href="https://www.h3rwau.com/">
+              进入个人博客 →
+              <small>www.h3rwau.com</small>
+            </a>
+            <a class="text-link" href="https://github.com/H3rwau" rel="noopener noreferrer">GitHub ↗</a>
+            <a class="text-link" href="./archive.html">旧版笔记归档 →</a>
+          </div>
         </div>
 
-        <aside class="panel" aria-labelledby="blog-heading">
-          <h2 id="blog-heading">个人技术博客</h2>
-          <p>后端开发、中间件、可观测性与 AI Agent 的原理复盘和实战记录，目前主要写在独立博客。</p>
-          <a class="cta" href="https://www.h3rwau.com/">
-            <span>
-              进入个人博客
-              <small>www.h3rwau.com</small>
-            </span>
-            <span class="arrow" aria-hidden="true">→</span>
-          </a>
-          <nav class="secondary" aria-label="其他入口">
-            <a class="text-link" href="https://github.com/H3rwau" rel="noopener noreferrer">GitHub</a>
-            <a class="text-link quiet" href="./archive.html">旧版笔记归档</a>
-          </nav>
+        <aside class="profile" aria-label="关于作者">
+          <div class="profile-head">
+            <img src="./assets/obito.jpg" alt="H3rwau 的头像" width="44" height="44">
+            <div>
+              <p class="eyebrow">ABOUT THE AUTHOR</p>
+              <strong>H3rwau</strong>
+              <span>Hers · 后端开发工程师</span>
+            </div>
+          </div>
+          <p class="quote">There is only one heroism in the world: to see the world as it is, and to love it.</p>
+          <div class="profile-links">
+            <a href="https://www.h3rwau.com/">博客 ↗</a>
+            <a href="https://github.com/H3rwau" rel="noopener noreferrer">GitHub ↗</a>
+          </div>
         </aside>
       </section>
 
-      <section class="focus" aria-labelledby="focus-heading">
-        <h2 id="focus-heading">关注方向</h2>
-        <ol>
-          <li>
-            <span class="num">01</span>
-            <span class="label">Java 后端</span>
-          </li>
-          <li>
-            <span class="num">02</span>
-            <span class="label">分布式与中间件</span>
-          </li>
-          <li>
-            <span class="num">03</span>
-            <span class="label">可观测性</span>
-          </li>
-          <li>
-            <span class="num">04</span>
-            <span class="label">AI Agent 开发</span>
-          </li>
-        </ol>
+      <section class="feed" aria-labelledby="entrances-title">
+        <div class="feed-head">
+          <div>
+            <p class="eyebrow">ELSEWHERE</p>
+            <h2 id="entrances-title">继续阅读</h2>
+          </div>
+        </div>
+
+        <div class="focus" aria-label="关注方向">
+          <p>Java 后端</p>
+          <p>分布式与中间件</p>
+          <p>可观测性</p>
+          <p>AI Agent 开发</p>
+        </div>
+
+        <nav class="index" aria-label="博客入口">
+          <a href="https://www.h3rwau.com/">
+            <span>文章</span>
+            <small>www.h3rwau.com</small>
+          </a>
+          <a href="https://www.h3rwau.com/category/list">
+            <span>分类</span>
+            <small>按主题浏览</small>
+          </a>
+          <a href="https://www.h3rwau.com/tag/list">
+            <span>标签</span>
+            <small>按关键词浏览</small>
+          </a>
+          <a href="https://www.h3rwau.com/archive/list">
+            <span>归档</span>
+            <small>按时间浏览</small>
+          </a>
+          <a href="./archive.html">
+            <span>旧版笔记归档</span>
+            <small>archive.html</small>
+          </a>
+        </nav>
       </section>
     </main>
 
-    <footer class="site">
-      <span>© 2026 H3rwau</span>
-      <span>seeking realistic romanticism in the ridiculous world.</span>
+    <footer class="footer">
+      <div class="footer-inner">
+        <span>© 2026 H3rwau</span>
+        <span>seeking realistic romanticism in the ridiculous world.</span>
+      </div>
     </footer>
   </div>
 
   <script>
     (function () {
       var root = document.documentElement;
-      var button = document.getElementById("theme-toggle");
+      var themeButton = document.getElementById("theme-toggle");
+      var menuButton = document.getElementById("menu-toggle");
+      var nav = document.getElementById("site-navigation");
 
       function currentTheme() {
         var stored = root.getAttribute("data-theme");
@@ -506,14 +675,20 @@
         return window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
       }
 
-      function apply(theme) {
+      function applyTheme(theme) {
         root.setAttribute("data-theme", theme);
         try { localStorage.setItem("h3rwau-theme", theme); } catch (e) {}
-        button.setAttribute("aria-label", theme === "dark" ? "切换到浅色模式" : "切换到深色模式");
+        themeButton.setAttribute("aria-label", theme === "dark" ? "切换到浅色模式" : "切换到深色模式");
       }
 
-      button.addEventListener("click", function () {
-        apply(currentTheme() === "dark" ? "light" : "dark");
+      themeButton.addEventListener("click", function () {
+        applyTheme(currentTheme() === "dark" ? "light" : "dark");
+      });
+
+      menuButton.addEventListener("click", function () {
+        var open = nav.classList.toggle("is-open");
+        menuButton.setAttribute("aria-expanded", open ? "true" : "false");
+        menuButton.setAttribute("aria-label", open ? "关闭导航菜单" : "打开导航菜单");
       });
     })();
   </script>
